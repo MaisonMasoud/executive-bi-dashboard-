@@ -42,6 +42,19 @@ UCI Online Retail Dataset.
 - Units Sold
 - Average Order Value
 
+## 💡 Actionable Business Recommendations
+
+Based on the sales performance analysis, the following recommendations can help improve business decision-making:
+
+### 1. Focus on High-Performing Products
+Prioritize the availability and promotion of top-revenue products to maintain strong sales performance and maximize revenue opportunities.
+
+### 2. Improve Market Performance
+Analyze countries with lower revenue and investigate potential growth opportunities through targeted marketing campaigns and market-specific strategies.
+
+### 3. Optimize Sales Planning
+Use monthly revenue trends to identify peak and low-performing periods, helping the business plan promotional campaigns, manage resources, and improve sales performance.
+
 ## 💻 Run Locally
 
 Install the required libraries:
