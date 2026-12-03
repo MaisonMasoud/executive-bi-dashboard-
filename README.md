@@ -42,6 +42,23 @@ UCI Online Retail Dataset.
 - Units Sold
 - Average Order Value
 
+## 📸 Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/01-dashboard-overview.png)
+
+### 2. Monthly Revenue Trend
+![Monthly Revenue Trend](screenshots/02-monthly-revenue-trend.png)
+
+### 3. Revenue by Country & Top Products
+![Country and Product Analysis](screenshots/03-country-and-product-analysis.png)
+
+### 4. Automated Business Insights
+![Automated Business Insights](screenshots/04-automated-business-insights.png)
+
+### 5. Top 5 Product Performance
+![Top 5 Product Performance](screenshots/05-top-5-products.png)
+
 ## 💡 Actionable Business Recommendations
 
 Based on the sales performance analysis, the following recommendations can help improve business decision-making:
